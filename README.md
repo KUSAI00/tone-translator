@@ -8,7 +8,7 @@ A translator that lets you choose the tone: formal, informal, simple or cool. It
 | **Formal** | Non sono d'accordo con **Lei**. |
 | **Cool** | **Non la vedo come te.** |
 
-![Tone Translator in Cool mode](photos/tone-translator/08-i-dont-agree-with-you/cool.png)
+![Switching "i don't agree with you" from Classic to Formal to Cool](photos/demo.gif)
 
 ## The bug
 
